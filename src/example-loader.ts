@@ -2,7 +2,7 @@ import { getExampleByName } from './router';
 
 (async function () {
   const params = new URLSearchParams(window.location.search);
-  const exampleName = params.get('example');
+  const exampleName = params.get('id');
 
   if (!exampleName) {
     document.body.innerHTML = `

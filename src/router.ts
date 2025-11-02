@@ -1,13 +1,13 @@
 export interface Example {
-  name: string;
+  id: string;
   title: string;
-  path: string;
 }
 
 export const examples: Example[] = [
-  { name: 'spinning-cube', title: 'Hello Cube', path: '/s.html?example=spinning-cube' },
+  { id: 'spinning-cube', title: 'Hello Cube' },
+  { id: 'haunted-house', title: 'Haunted House' },
 ];
 
-export function getExampleByName(name: string): Example | undefined {
-  return examples.find((ex) => ex.name === name);
+export function getExampleByName(id: string): Example | undefined {
+  return examples.find((ex) => ex.id === id);
 }

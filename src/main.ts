@@ -10,7 +10,7 @@ app.innerHTML = `
     ${examples
       .map(
         (example) => `
-      <li><a href="${example.path}">${example.title}</a></li>
+      <li><a href="/example.html?id=${example.id}">${example.title}</a></li>
     `
       )
       .join('')}
